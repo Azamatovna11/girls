@@ -77,3 +77,94 @@ body {
 .clothing-item button:hover {
   background-color: #555;
 }
+.header{
+    width: 1200px;
+    height: 50px;
+    margin: auto;
+    border-radius: 100px;
+    background-color: rgb(252, 238, 220);
+    object-fit: cover;
+    display: flex;
+    justify-content: space-between;
+}
+
+.small-logo {
+  width: 50px; 
+  height: auto; 
+  border-radius: 100px;
+}
+
+.magazin{
+    display: flex;
+    align-items: center;
+}
+
+.magazin-li{
+    list-style: none;
+    display: flex;
+    gap: 70px;
+}
+
+.magazin-btn button{
+    width: 100px;
+    height: 50px;
+    border-radius: 100px;
+    background-color: black;
+    color: rgb(252, 238, 220) ;
+    font-size: 18px;
+}
+
+.footer {
+  background-color: #fbe9db;
+  padding: 20px 0;
+  border-top: 1px solid #ddd;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.footer-logo p {
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #000;
+}
+
+.img1{
+    width: 30px;
+    height: 30px;
+}
